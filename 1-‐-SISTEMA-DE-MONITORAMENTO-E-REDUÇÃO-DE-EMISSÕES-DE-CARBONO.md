@@ -5,3 +5,4 @@
 * Organizações não governamentais (ONGs) que trabalham com a sustentabilidade e a preservação ambiental.
 **Contribuição para Metas Sustentáveis:** O sistema apoia o ODS 13, "Ação contra a Mudança Global do Clima", ao fornecer ferramentas para que usuários possam medir e reduzir suas emissões. Ele promove a conscientização sobre a importância da sustentabilidade e incentiva ações individuais e coletivas para mitigar os efeitos das mudanças climáticas. A funcionalidade de compensação ajuda a criar um ciclo positivo, onde os usuários podem não apenas reduzir suas emissões, mas também contribuir para projetos que ajudam a capturar carbono da atmosfera.
 
+
